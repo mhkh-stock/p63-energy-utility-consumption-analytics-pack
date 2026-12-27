@@ -1,0 +1,25 @@
+site_id,site_name,city,site_type,area_sqm,department,allocation_share
+S01,Head Office,Lahore,Office,4200,Finance,0.15
+S01,Head Office,Lahore,Office,4200,IT,0.15
+S01,Head Office,Lahore,Office,4200,Operations,0.45
+S01,Head Office,Lahore,Office,4200,Sales,0.25
+S02,North Warehouse,Lahore,Warehouse,6800,Operations,0.8
+S02,North Warehouse,Lahore,Warehouse,6800,Sales,0.2
+S03,South Warehouse,Karachi,Warehouse,5900,Operations,0.85
+S03,South Warehouse,Karachi,Warehouse,5900,Sales,0.15
+S04,Call Centre,Islamabad,Office,2600,Customer Support,0.7
+S04,Call Centre,Islamabad,Office,2600,IT,0.2
+S04,Call Centre,Islamabad,Office,2600,Operations,0.1
+S05,Retail Flagship,Lahore,Retail,1800,Operations,0.15
+S05,Retail Flagship,Lahore,Retail,1800,Sales,0.85
+S06,Retail North,Rawalpindi,Retail,1200,Operations,0.1
+S06,Retail North,Rawalpindi,Retail,1200,Sales,0.9
+S07,Retail South,Karachi,Retail,1350,Operations,0.12
+S07,Retail South,Karachi,Retail,1350,Sales,0.88
+S08,Production Unit,Faisalabad,Production,7400,IT,0.1
+S08,Production Unit,Faisalabad,Production,7400,Operations,0.15
+S08,Production Unit,Faisalabad,Production,7400,Production,0.75
+S09,Cold Store,Multan,Warehouse,3100,Operations,0.9
+S09,Cold Store,Multan,Warehouse,3100,Sales,0.1
+S10,Training Centre,Peshawar,Office,1500,Operations,0.4
+S10,Training Centre,Peshawar,Office,1500,People & Culture,0.6

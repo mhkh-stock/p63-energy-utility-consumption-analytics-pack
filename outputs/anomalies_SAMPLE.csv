@@ -1,0 +1,14 @@
+meter_id,site_id,utility,date,anomaly_type,units,meter_median_units,ratio_or_run_days
+S02-W1,S02,water,2025-09-12,missing_reading,,,
+S06-E1,S06,electricity,2025-04-03,missing_reading,,,
+S06-E1,S06,electricity,2025-04-04,missing_reading,,,
+S06-E1,S06,electricity,2025-04-05,missing_reading,,,
+S10-G1,S10,gas,2025-01-19,missing_reading,,,
+S10-G1,S10,gas,2025-01-20,missing_reading,,,
+S01-E1,S01,electricity,2025-11-09,spike,1762.88,1350.86,2.09
+S05-E1,S05,electricity,2025-06-21,spike,2261.82,802.33,2.41
+S08-E1,S08,electricity,2025-03-14,spike,5912.38,2231.77,2.57
+S08-E1,S08,electricity,2025-08-02,spike,4322.95,2231.77,2.18
+S08-G1,S08,gas,2025-02-11,spike,577.16,204.17,2.43
+S09-E1,S09,electricity,2025-07-18,spike,5144.73,1847.31,2.27
+S03-E1,S03,electricity,2025-05-06,stuck_meter,1090.53,936.76,10

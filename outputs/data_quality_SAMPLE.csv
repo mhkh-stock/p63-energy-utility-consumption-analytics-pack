@@ -1,0 +1,10 @@
+rule,passed,detail
+raw = clean + quarantined,True,raw 9491 clean 9484 neg 3 dup 4
+negative readings quarantined,True,3
+duplicate meter-days quarantined,True,4
+missing meter-days identified,True,6
+no negative values in clean data,True,
+clean meter-days unique,True,9484 vs 9484
+allocation shares sum to 1 per site,True,
+all clean dates in 2025,True,
+"electricity rows have peak+offpeak, others volume",True,
